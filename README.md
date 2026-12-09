@@ -33,7 +33,7 @@ Captured from the deployed site.
 
 ## Folder structure
 ```
-Roman_Xhianlee_Section/
+Roman_XhianleeAshville_AIBJ1/
 ├── index.html
 ├── README.md
 ├── data/portfolio.json
