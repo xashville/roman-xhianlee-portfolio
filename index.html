@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Personal portfolio website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="bg" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" id="brand" href="#home"></a>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to light mode"><span class="icon" aria-hidden="true"></span></button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <p id="status" class="status container" role="status">Loading portfolio…</p>
+    <div id="error" class="error container" role="alert" hidden>
+      <h2>The portfolio could not be loaded</h2>
+      <p id="error-message"></p>
+      <p>If you opened index.html directly from your files, start a local server instead (for example, the VS Code Live Server extension), because fetch() does not work with file:// addresses.</p>
+    </div>
+
+    <div id="content" hidden>
+      <section id="home" class="section container hero" aria-labelledby="hero-name">
+        <div class="hero-text">
+          <p id="hero-eyebrow" class="eyebrow"></p>
+          <h1 id="hero-name"></h1>
+          <p id="hero-role" class="hero-role"></p>
+          <p id="hero-tagline" class="hero-tagline"></p>
+          <div class="hero-actions">
+            <a id="hero-cta" class="btn" href="#about"></a>
+            <a id="hero-cta2" class="btn btn-ghost" href="#contact"></a>
+          </div>
+        </div>
+        <img id="hero-img" class="hero-img" alt="" width="200" height="200">
+      </section>
+
+      <section id="about" class="section container" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <p id="about-intro" class="muted"></p>
+        <h3>Personal information</h3>
+        <dl id="personal-info" class="info-grid"></dl>
+        <h3>Background</h3>
+        <p id="about-background"></p>
+        <h3>Goals</h3>
+        <p id="about-goals"></p>
+        <h3>Interests</h3>
+        <ul id="interest-list" class="chips"></ul>
+        <h3>Hobbies</h3>
+        <div id="hobby-list" class="hobbies"></div>
+      </section>
+
+      <section id="skills" class="section container" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <div id="skills-list" class="skill-groups"></div>
+      </section>
+
+      <section id="projects" class="section container" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div id="project-filters" class="filters" role="group" aria-label="Filter projects by technology"></div>
+        <p id="projects-count" class="muted small" role="status"></p>
+        <div id="project-list" class="project-grid"></div>
+      </section>
+
+      <section id="education" class="section container" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ol id="education-list" class="timeline"></ol>
+      </section>
+
+      <section id="contact" class="section container" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p id="contact-message" class="muted"></p>
+        <p><a id="contact-email" class="email-link" href="#contact"></a></p>
+        <ul id="social-links" class="social-links"></ul>
+        <p class="back"><a href="#home">← Back to home</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p id="footer-text" class="container small"></p>
+  </footer>
+</body>
+</html>

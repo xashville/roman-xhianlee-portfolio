@@ -1,0 +1,165 @@
+{
+  "personalInfo": {
+    "siteTitle": "Portfolio",
+    "name": "Xhianlee Ashville Roman",
+    "eyebrow": "Welcome",
+    "headline": "Hi, I'm Xhianlee Ashville Roman.",
+    "role": "Information Technology Student",
+    "tagline": "I'm an Information Technology student with a passion for building web applications and exploring new technologies. I enjoy creating user-friendly interfaces and writing clean, efficient code. In my free time, I love to contribute to open-source projects and stay updated with the latest trends in the tech industry.",
+    "ctaText": "View my profile",
+    "ctaLink": "#about",
+    "secondaryCtaText": "Email me",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait of Xhianlee Ashville Roman wearing a white polo shirt against a blue background",
+    "email": "xhianlee.ashville13@gmail.com",
+    "contactMessage": "Questions, collaborations, or feedback on my projects are welcome. Send me an email or find me on the profiles below.",
+    "footerName": "ASHVILLE",
+    "details": [
+      {
+        "label": "Location",
+        "value": "San Francisco, Agusan del Sur"
+      },
+      {
+        "label": "Email",
+        "value": "xhianlee.ashville13@gmail.com"
+      },
+      {
+        "label": "Languages",
+        "value": "English, Filipino"
+      }
+    ],
+    "about": {
+      "intro": "A bit more about who I am, what I've studied, and what I spend my time on.",
+      "background": "I study Information Technology and learn by building. My coursework has taken me from HTML and CSS to JavaScript, PHP with MySQL, and Nuxt with Tailwind CSS. I like projects where I can see the result in the browser and improve it step by step.",
+      "goals": "I want to grow into a full-stack developer, build software that is useful to people, and keep learning through real projects.",
+      "interests": [
+        "Travelling",
+        "Learning New Skills",
+        "Gaming"
+      ],
+      "hobbies": [
+        {
+          "title": "Video & Photo Editing",
+          "description": "Creating compelling visual content for various platforms."
+        },
+        {
+          "title": "Coding & Exploring Technology",
+          "description": "Building small projects and exploring new technologies to improve my programming skills."
+        },
+        {
+          "title": "Traveling & Photography",
+          "description": "Exploring new places, capturing memorable moments, and discovering different experiences."
+        }
+      ]
+    }
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/xashville"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/xhianlee.ashville.roman"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ashvillee_/"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Front-end development",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Vue",
+        "Nuxt",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Back-end development",
+      "items": [
+        "PHP",
+        "MySQL",
+        "Laravel"
+      ]
+    },
+    {
+      "category": "Creative",
+      "items": [
+        "Video Editing",
+        "Photography",
+        "Photo Editing"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "College, Information Technology",
+      "years": "2024 – present",
+      "description": "Coursework in web development, databases, and software engineering."
+    },
+    {
+      "institution": "Agusan del Sur National High School, Senior High School Department",
+      "program": "Senior High School",
+      "years": "2022 – 2024",
+      "description": ""
+    },
+    {
+      "institution": "Agusan del Sur National High School",
+      "program": "Junior High School",
+      "years": "2018 – 2022",
+      "description": ""
+    },
+    {
+      "institution": "Seventh Day Adventist Elementary School Inc.",
+      "program": "Elementary",
+      "years": "2012 – 2018",
+      "description": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Nuxt Portfolio",
+      "description": "My first Nuxt front-end: a two-page portfolio with dark and light themes, an animated background, and cursor and click effects.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of the Nuxt portfolio home page in dark mode with a blue and orange gradient background",
+      "technologies": [
+        "Nuxt",
+        "Vue",
+        "Tailwind CSS"
+      ],
+      "link": "https://github.com/xashville/nuxt-profile"
+    },
+    {
+      "title": "Bluewater Academy Student Directory",
+      "description": "A Nuxt student directory built from reusable components such as cards, status badges, and copy buttons. It has search, course and status filters, a grid and list view, and a profile page for each student.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Screenshot of the Bluewater Academy Students page showing a searchable grid of student cards in blue tones",
+      "technologies": [
+        "Nuxt",
+        "Vue",
+        "Reusable components"
+      ],
+      "link": "https://github.com/xashville/student-profile"
+    },
+    {
+      "title": "Ashvill Health Clinic Appointment System",
+      "description": "A group project built with a team of three: a web-based appointment booking system for a small clinic. Clients book a slot online without an account, and staff manage doctors and appointments from a protected admin area. Each booking sends a Gmail confirmation and creates a Google Calendar event, and the database blocks double-booking of the same slot.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Screenshot of the Ashvill Health Clinic booking form with date, doctor, and patient detail fields",
+      "technologies": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "Google Calendar API",
+        "Gmail SMTP"
+      ],
+      "link": "https://github.com/lyndS-spec/IT-109-Final-Project---Clinic-Appointments"
+    }
+  ]
+}
