@@ -29,7 +29,7 @@ Captured from the deployed site.
 
 | Desktop | Mobile |
 | --- | --- |
-| ![Desktop view of the portfolio](screenshots/desktop.png) | ![Mobile view of the portfolio](screenshots/mobile.png) |
+| ![Desktop view of the portfolio](screenshots/websiteview.png) | ![Mobile view of the portfolio](screenshots/mobileview.png) |
 
 ## Folder structure
 ```
