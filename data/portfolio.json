@@ -160,6 +160,18 @@
         "Gmail SMTP"
       ],
       "link": "https://github.com/lyndS-spec/IT-109-Final-Project---Clinic-Appointments"
+    },
+  {
+ "title": "Demo Project",
+ "description": "A sample project added only through the JSON file.",
+ "image": "images/project1.jpg",
+ "imageAlt": "Placeholder screenshot for the demo project",
+ "technologies": ["JavaScript", "JSON"],
+ "link": "https://github.com/xashville"
+
+
     }
   ]
+
+
 }
